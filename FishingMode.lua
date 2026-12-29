@@ -249,6 +249,7 @@ function FishingMode:CreateBackupEquipmentSet()
     -- We only want to create a backup if we don't already have one
     -- If a backup exists it's because we couldn't swap when we existed fishing mode
     if not setId then
+        C_EquipmentSet.ClearIgnoredSlotsForSave()
         C_EquipmentSet.CreateEquipmentSet(FISHING_MODE_EQUIPMENT_SET_NAME)
     end
 end
