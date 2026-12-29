@@ -123,11 +123,7 @@ end
 
 function FishingMode:OnIconClick(button)
     if button == "LeftButton" then
-        if FishingMode:IsActive() then
-            FishingMode:Stop()
-        else
-            FishingMode:Start()
-        end
+        FishingMode:Toggle()
     else
         if IsShiftKeyDown() then
             FishingModeEditModeFrame:Show()
@@ -491,12 +487,7 @@ local function RemovePlayerBuffByID(spellID)
     for buffIndex = 1, 40 do
         local buffAtIndex = C_UnitAuras.GetBuffDataByIndex("player", buffIndex)
         if buffAtIndex and buffAtIndex.spellId == spellID then
-            if UnitAffectingCombat("player") then
-                spellFrame:RegisterEvent("PLAYER_REGEN_ENABLED")
-            else
-                CancelUnitBuff("player", buffIndex)
-            end
-
+            CancelUnitBuff("player", buffIndex)
             return
         end
     end
