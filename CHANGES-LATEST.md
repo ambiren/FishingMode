@@ -1,3 +1,10 @@
+## v1.8.1
+
+* Fix potential issue with ignored slots when saving the backup set
+* Internal changes
+  * Minor code cleanup
+  * Switch most dependencies to pkgmeta externals so they can be updated automatically
+
 ## v1.8.0
 
 * Add support for WoW Forever

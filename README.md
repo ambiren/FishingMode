@@ -42,7 +42,7 @@ When this option is selected, fishing mode will automatically pause itself when 
 
 #### Volume Overrides
 
-You can have fishing mode automatically adjust the various sound levels of the game when active. To do so, you need to enable the option titled Override Volume Levels. This will cause the controls beneath it to become active. Each one functions the same way for each of the sound channels. If the checkbox for a channel is not ticked, then fishing mode will not make any volume adjustments for that channel. If the box is ticked, then fishing mode will set the volume level to the value selected on the slider to the right. 
+You can have fishing mode automatically adjust the various sound levels of the game when active. To do so, you need to enable the option titled Override Volume Levels. This will cause the controls beneath it to become active. Each one functions the same way for each of the sound channels. If the checkbox for a channel is not ticked, then fishing mode will not make any volume adjustments for that channel. If the box is ticked, then fishing mode will set the volume level to the value selected on the slider to the right.
 
 # WoW Forever Differences
 
@@ -55,3 +55,7 @@ The auto-equip option is enabled by default. This is an important option in Fore
 ## Combat
 
 Addons cannot change your weapons automatically when you are in combat. If you are attacked while Fishing Mode is enabled, you will need to manually equip the weapons you want. The easiest way to do this is to go into the equipment manager and look for the "Fishing Mode Backup" set. This set contains all the items you had before you enabled Fishing Mode, so equipping this will put your weapons back. When you exit combat, Fishing Mode will automatically equip your "Fishing" set again.
+
+# Building
+
+Because the dependencies of this project are defined in the `.pkgmeta` file, a build step is necessary to generate an installable artifact. [BigWigs Packager](https://github.com/BigWigsMods/packager) can handle this. Follow the instructions there to create the release. You can use any bash-compatible shell (including Git Bash or Cygwin) and you will need `svn` (Subversion) and `awk` available.
