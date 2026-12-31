@@ -23,6 +23,6 @@ externals:
     lib/LibDBIcon-1.0:
         url: https://repos.wowace.com/wow/libdbicon-1-0/trunk/LibDBIcon-1.0
         tag: latest
-embedded-libraries:
+tools-used:
     - libdatabroker-1-1
     - libstub
